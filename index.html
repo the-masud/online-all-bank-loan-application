@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Home • Online Bank</title>
+<style>
+:root{
+  --green:#0b733d; --green-dark:#08572e; --muted:#5f6c7b;
+  --card:#fff; --bg:#f4f7fa; --radius:12px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#0f172a}
+.header{background:var(--green);color:#fff;padding:14px 18px;font-weight:700}
+.nav{background:linear-gradient(180deg,var(--green),var(--green-dark));padding:12px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
+.nav a{color:#fff;text-decoration:none;font-weight:700;padding:8px 12px;border-radius:6px}
+.nav a:hover{background:rgba(255,255,255,0.08)}
+.container{max-width:1100px;margin:26px auto;padding:0 18px}
+.hero{background:linear-gradient(90deg,rgba(11,115,61,0.95),rgba(13,143,75,0.95));color:#fff;padding:48px;border-radius:12px;box-shadow:0 6px 18px rgba(12,18,30,0.06);text-align:center}
+.hero h1{margin:0;font-size:36px}
+.hero p{margin-top:12px;font-size:18px;opacity:0.95}
+.card{background:var(--card);padding:22px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(12,18,30,0.06);margin-top:20px}
+.grid{display:flex;gap:16px;flex-wrap:wrap}
+.service{flex:1 1 220px;padding:16px;border-radius:10px;border:1px solid #e6e8ec;background:#fff;font-weight:700;text-align:center}
+.footer{padding:30px;text-align:center;color:var(--muted);margin-top:30px}
+
+/* small screens */
+@media(max-width:800px){
+  .hero h1{font-size:28px}
+  .grid{flex-direction:column}
+  .nav{gap:8px}
+}
+</style>
+</head>
+<body>
+
+<div class="header">Online All Bank Loan Application</div>
+
+<nav class="nav">
+  <a href="index.html">HOME</a>
+  <a href="notice.html">Notice</a>
+  <a href="about.html">ABOUT Us</a>
+  <a href="mobile.html">Mobile Banking</a>
+  <a href="services.html">Our Services</a>
+  <a href="application.html">Application Form</a>
+</nav>
+
+<div class="container">
+  <section class="hero" aria-label="Welcome">
+    <h1>Welcome to Online All Bank Service</h1>
+    <p>ঘরে বসেই ব্যাংক অ্যাপ্লিকেশন — লোন, একাউন্ট ও মোবাইল ব্যাংকিং সাপোর্ট। দ্রুত, নিরাপদ ও কাগজবিহীন।</p>
+  </section>
+
+  <div class="card" aria-label="About short">
+    <h2>আমাদের সম্পর্কে (সংক্ষিপ্ত)</h2>
+    <p>আমরা একটি অনলাইন সার্ভিস প্ল্যাটফর্ম, যেখানে আপনি ঘরে বসেই ব্যাংক অ্যাকাউন্ট খুলতে, লোনের আবেদন করতে এবং মোবাইল ব্যাংকিং ব্যবহারের তথ্য পেতে পারবেন। আমাদের লক্ষ্য — দ্রুত ও ঝামেলামুক্ত সেবা প্রদান।</p>
+  </div>
+
+  <div class="card">
+    <h2>Our Quick Services</h2>
+    <div class="grid">
+      <div class="service">Savings Account</div>
+      <div class="service">Current Account</div>
+      <div class="service">Online Loan</div>\
+      <div class="service">Bank Loan</div>
+      <div class="service">Mobile Banking</div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">© 2025 Online All Bank • Contact: onlineallbankloan243@gmail.com</footer>
+
+</body>
+</html>
